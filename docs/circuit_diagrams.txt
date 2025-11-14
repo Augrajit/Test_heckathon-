@@ -1,0 +1,42 @@
+
+### User-Side Circuit Diagram (ESP32)
+
+<pre>
+                      ESP32
+                     +----------------------------------+
+(3.3V)---------------| 3.3V                             |
+(GND)----------------| GND                              |
+                     |                                  |
+(D5)-----------------| GPIO5  (TRIG)  -> Ultrasonic     |
+(D18)----------------| GPIO18 (ECHO)  <- Ultrasonic     |
+                     |                                  |
+(A0/GPIO34)----------| GPIO34 (LDR)   -> LDR -> GND      |
+                     |                                  |
+(D19)----------------| GPIO19 (BUTTON) -> Button -> GND |
+                     |                                  |
+(D21)----------------| GPIO21 (BUZZER) -> Buzzer -> GND |
+                     |                                  |
+(D22)----------------| GPIO22 (RED_LED) -> LED -> GND   |
+(D23)----------------| GPIO23 (YELLOW_LED) -> LED -> GND|
+(D25)----------------| GPIO25 (GREEN_LED) -> LED -> GND |
+                     |                                  |
+(D4)-----------------| GPIO4  (SDA)   -> OLED           |
+(D15)----------------| GPIO15 (SCL)   -> OLED           |
+                     +----------------------------------+
+</pre>
+
+### Rickshaw-Side Circuit Diagram (ESP32 + GPS)
+
+<pre>
+                      ESP32
+                     +----------------------------------+
+(3.3V)---------------| 3.3V                             |
+(GND)----------------| GND                              |
+                     |                                  |
+(D16/RXD2)-----------| GPIO16 (RXD2) <- GPS TX           |
+(D17/TXD2)-----------| GPIO17 (TXD2) -> GPS RX           |
+                     |                                  |
+(D4)-----------------| GPIO4  (SDA)   -> OLED           |
+(D15)----------------| GPIO15 (SCL)   -> OLED           |
+                     +----------------------------------+
+</pre>
